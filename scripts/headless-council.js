@@ -549,7 +549,7 @@ async function main() {
 
   try {
     const topic = fm.topic;
-    const maxRounds = parseInt(fm.max_rounds || "7", 10);
+    const maxRounds = parseInt(fm.max_rounds || "5", 10);
     const gitMode = fm.git_commit || "final_only";
 
     // Resolve lens pair
