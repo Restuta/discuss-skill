@@ -128,8 +128,8 @@ const CLI_PROFILES = {
   codex: {
     name: "Codex",
     binary: "codex",
-    defaultModel: "gpt-5.6-sol",
-    defaultEffort: "xhigh",
+    defaultModel: "gpt-6.3-astra",
+    defaultEffort: "high",
     efforts: ["low", "medium", "high", "xhigh", "max"],
     buildCmd: (promptFile, cwd, model, effort) => {
       const m = validateModel(model, "codex");
